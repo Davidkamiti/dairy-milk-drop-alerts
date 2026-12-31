@@ -4,9 +4,9 @@ A decision-support tool that flags cows whose daily milk yield falls unusually, 
 checked early by the farmer or vet. Built end to end in Python: data cleaning, exploratory analysis,
 feature engineering, simulated test labels, rule baselines, a LightGBM model, and a Streamlit dashboard.
 
-**Live demo:** _link coming after deployment_
+**Live demo:** https://dairy-milk-drop-alerts.streamlit.app
 
-![C:\Users\USER\OneDrive\Documents\Detecting Low milk yield in Dairy cows\dashboard.png]
+!C:\Users\USER\OneDrive\Documents\Detecting Low milk yield in Dairy cows\dashboard.png
 
 ## The problem
 A drop in milk yield is often one of the first visible signs of illness (mastitis, lameness,
