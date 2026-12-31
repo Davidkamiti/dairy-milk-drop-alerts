@@ -6,7 +6,7 @@ feature engineering, simulated test labels, rule baselines, a LightGBM model, an
 
 **Live demo:** _link coming after deployment_
 
-!["C:\Users\USER\OneDrive\Documents\Detecting Low milk yield in Dairy cows\dashboard.png")
+!C:\Users\USER\OneDrive\Documents\Detecting Low milk yield in Dairy cows\dashboard.png
 
 ## The problem
 A drop in milk yield is often one of the first visible signs of illness (mastitis, lameness,
