@@ -1,0 +1,15 @@
+# Python and Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Generated data (recreate by running notebooks 01-04)
+data/processed/
+
+# Secrets and local settings (never upload)
+.env
+*.key
+
+# Windows
+Thumbs.db
+desktop.ini

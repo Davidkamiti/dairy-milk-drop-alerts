@@ -1,0 +1,7 @@
+,sudden days caught %,gradual days caught %,false alarms per 100 control cow-days,precision %,sudden cows caught %,gradual cows caught %,median days to first alert (sudden),median days to first alert (gradual)
+rule_pct25_or_slide3,78.0,23.3,2.6,67.9,98.7,61.3,1.0,4.5
+alert_roll7_20,44.3,9.9,2.8,51.4,100.0,49.3,1.0,5.0
+alert_model_18,34.1,3.7,2.8,40.6,100.0,26.7,1.0,4.0
+alert_simple_18,40.9,4.1,2.5,48.1,100.0,26.7,1.0,4.0
+alert_clean_18,46.3,7.1,2.9,49.3,100.0,41.3,1.0,4.0
+alert_gap3_simple_12,55.0,10.8,2.8,55.7,100.0,45.3,1.0,4.5

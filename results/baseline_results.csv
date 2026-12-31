@@ -1,0 +1,6 @@
+,sudden days caught %,gradual days caught %,false alarms per 100 control cow-days,precision %,sudden cows caught %,gradual cows caught %,median days to first alert (sudden),median days to first alert (gradual),within_budget
+rule_pct17,50.8,15.2,4.2,45.9,100.0,62.7,0.0,4.0,False
+rule_slide3,68.0,22.2,1.5,76.0,97.3,56.0,2.0,4.5,True
+rule_2of3,50.5,10.6,2.4,57.7,100.0,50.7,1.0,4.0,True
+rule_pct17_or_slide3,84.4,30.2,5.3,54.1,100.0,76.0,0.0,4.0,False
+rule_pct25_or_slide3,78.0,23.3,2.6,67.9,98.7,61.3,1.0,4.5,True
