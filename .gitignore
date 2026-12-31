@@ -13,3 +13,6 @@ data/processed/
 # Windows
 Thumbs.db
 desktop.ini
+
+# Anaconda project database
+anaconda_projects/
