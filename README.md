@@ -87,7 +87,7 @@ results/            result tables from notebooks 05-06
 - **Add automated tests** (pytest) for the data preparation and alert code.
 
 ## Author
-**[Your name]**: [one line about you, e.g. "Learning data science, with a special interest in agriculture and animal health."]
-[LinkedIn or GitHub profile link]
+**[David Kamiti]**: [Data Scientist with a passion for agriculture and animals health"]
+[https://www.linkedin.com/feed/]
 
 This project is for learning and portfolio purposes and is not veterinary advice.
